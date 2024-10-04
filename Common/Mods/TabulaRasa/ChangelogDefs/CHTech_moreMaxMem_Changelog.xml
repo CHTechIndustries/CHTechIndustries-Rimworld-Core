@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<!-- base (more info: https://github.com/Outpost-21/Tabula-Rasa/wiki/In-Game-Updates): 
+	<TabulaRasa.UpdateDef>
+		<defName>CHTechCore_"yyyymmdd"</defName>
+		<date>yyyy/mm/dd</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Header</header>
+				<text>text
+text2</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Mems_Ported</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+
+notes: 
+1. if multiple updates in same day, end with an "_x", where "x" is the number of releases it is from that day (so if there are 3 releases, it will be "date_1", "date_2", and "date_3"
+2. if multiple lines in single text, to /n
+-->
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_2024104</defName>
+		<date>2024/10/04</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Update</header>
+				<text>Port to rimworld 1.5</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/1.5</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20250711</defName>
+		<date>2025/07/11</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Update</header>
+				<text>Port to rimworld 1.6</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/1.6</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261025</defName>
+		<date>2026/10/25</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Update</header>
+				<text>Port to rimworld 1.7</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v2.0.0</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261128</defName>
+		<date>2026/11/28</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Clean</header>
+				<text>Clean and re-design the update</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v3.1.0</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261203_1</defName>
+		<date>2026/12/03</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Prepare</header>
+				<text>Prepare and aid in primary polishing</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v3.1.1</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261203_2</defName>
+		<date>2026/12/03</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Details</header>
+				<text>Edit minute details, add changelog</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v3.1.2</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+		<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261223</defName>
+		<date>2026/12/23</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Remove 1.7</header>
+				<text>Remove 1.7. load folders make it still work in 1.7, but a functional 1.7 one is still to be made</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v5.0.0-pre</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+</Defs>
