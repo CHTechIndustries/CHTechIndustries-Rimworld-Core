@@ -18,7 +18,10 @@ So, a simpler overview:
 With this mod you can have way more memes with ideology (0-100 memes).
 You can change the minimum memes and the maximum memes in the mod settings options. (broken)
 You can also change how many memes NPC factions have (1-3 memes).
-You can also change the maximum amount of venerated animals (18 venerated animals).</description>
+You can also change the maximum amount of venerated animals (18 venerated animals).
+
+note: this mod purpusfully doesn't "support" 1.7. In 1.7 there seems to be an intermitent issue. This mod will work on 1.7, but can often malfunction. a 1.7+ will come "soon"
+</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
