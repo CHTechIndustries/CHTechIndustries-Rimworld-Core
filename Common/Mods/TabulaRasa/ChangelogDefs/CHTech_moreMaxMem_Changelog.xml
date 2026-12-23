@@ -168,4 +168,27 @@ notes:
 			</li>
 		</links>
 	</TabulaRasa.UpdateDef>
+		<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261223</defName>
+		<date>2026/12/23</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Remove 1.7</header>
+				<text>Remove 1.7. load folders make it still work in 1.7, but a functional 1.7 one is still to be made</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v5.0.0-pre</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
 </Defs>
