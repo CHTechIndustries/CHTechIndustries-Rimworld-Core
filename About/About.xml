@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ModMetaData>
-	<name>More Max Memes: ported</name>
-	<author>kenx00x</author>
+	<name>More Max Memes: Continued</name>
+	<author>kenx00x, CTH2004</author>
 	<supportedVersions>
-		<li>1.7</li>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
 	</supportedVersions>
-	<url>https://steamcommunity.com/sharedfiles/filedetails/?id=2552870228</url>
+	<url>https://github.com/CTH999/More-Max-Memes</url>
 	<packageId>kenx00x.MoreMaxMemes</packageId>
-	<description>One of (in my opinion) best mods for increase the max number of memes. Alas, it hasn't appeared to be updated, so here is a temporary port:
-	It is been ported by: CTH2004
-	
-	P.S. if the author asks, I will remove this, no questions asked. So, if it disapeares, you know why!
+	<description>Let me tell you a story, a story of one of the best ideology mods. It makes things many times better than vanilla. To be precise, it makes ideology 12.5 times better that Vanilla Memes Expanded Or, if you base it off of vanilla, 33.3333... times better than vanilla
 
-Anyways, here's the original (much better than mine) description:
- 	
-With this mod you can have way more memes with ideology (0-100 memes by default).
-You can change the minimum memes and the maximum memes in the mod settings options.
-You can also change how many memes NPC factions have (1-3 memes by default).
-You can also change the maximum amount of venerated animals (18 venerated animals by default). </description>
+Now, you may be asking how. And, well, I'll tell you. It increases the maximum number of memes you can have to a max of 100! And venerated animals
+
+So, a simpler overview: 
+With this mod you can have way more memes with ideology (0-100 memes).
+You can change the minimum memes and the maximum memes in the mod settings options. (broken)
+You can also change how many memes NPC factions have (1-3 memes).
+You can also change the maximum amount of venerated animals (18 venerated animals).
+
+note: this mod purpusfully doesn't "support" 1.7. In 1.7 there seems to be an intermitent issue. This mod will work on 1.7, but can often malfunction. a 1.7+ will come "soon"
+</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
@@ -30,4 +34,10 @@ You can also change the maximum amount of venerated animals (18 venerated animal
 			<displayName>Ideology</displayName>
 		</li>
 	</modDependencies>
+	<loadAfter>
+		<li>chtech.core</li> <!-- contains some miscelaneus patches, makes tweaksgalore default to better setup -->
+		<li>neronix17.toolbox</li> <!-- adds changelog capability -->
+		<li>sarg.alphamemes</li>
+		<li>vanillaexpanded.vmemese</li>
+	</loadAfter>
 </ModMetaData>
