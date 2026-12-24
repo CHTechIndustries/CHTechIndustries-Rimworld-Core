@@ -1,16 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>CHTechIndustries Core</name>
+	<name>CHTechIndustries Core: Revamped</name>
 	<author>CTH2004</author>
-	<packageId>CHTech.core</packageId>
+	<packageId>CHTech.coreRevamped</packageId>
 	<supportedVersions>
-		<li>1.4</li>
-		<li>1.5</li>
-		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
 	<url>https://github.com/CHTechIndustries/CHTechIndustries-Rimworld-Core/wiki</url>
-	<modVersion>3.2.0</modVersion>
+	<modVersion>0.0.0</modVersion>
 	<description>A simple core for all mods by CHTechIndustries!
 
 This mod is designed for a few simple things:
@@ -146,6 +143,8 @@ Note: While not a requirment, the mod Need Bar Overflow by AmCh is highly recomm
 			<!-- similar code is included in this mod, so it could cause errors (unlikley), and is redundent (guarenteed) -->
 			<li>paragon.hanul.unlimitedarmor</li>
 			<li>grimm.unlimited</li>
+			
+			<packageId>CHTech.core</packageId> <!--the original mod -->
 			
 	</incompatibleWith>
 </ModMetaData>
