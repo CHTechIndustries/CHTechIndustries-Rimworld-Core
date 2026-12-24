@@ -2,8 +2,11 @@
 <ModMetaData>
 	<name>CHTechIndustries Core: Revamped</name>
 	<author>CTH2004</author>
-	<packageId>CHTech.coreRevamped</packageId>
+	<packageId>CHTech.core.Revamped</packageId>
 	<supportedVersions>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
 	<url>https://github.com/CHTechIndustries/CHTechIndustries-Rimworld-Core/wiki</url>
