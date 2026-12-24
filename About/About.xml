@@ -1,150 +1,40 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <ModMetaData>
-	<name>CHTechIndustries Core: Revamped</name>
-	<author>CTH2004</author>
-	<packageId>CHTech.coreRevamped</packageId>
+	<name>More Max Memes: Continued</name>
+	<author>kenx00x, CTH2004</author>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
-	<url>https://github.com/CHTechIndustries/CHTechIndustries-Rimworld-Core/wiki</url>
-	<modVersion>0.0.0</modVersion>
-	<description>A simple core for all mods by CHTechIndustries!
+	<url>https://github.com/CTH999/More-Max-Memes</url>
+	<packageId>kenx00x.MoreMaxMemes</packageId>
+	<description>Let me tell you a story, a story of one of the best ideology mods. It makes things many times better than vanilla. To be precise, it makes ideology 12.5 times better that Vanilla Memes Expanded Or, if you base it off of vanilla, 33.3333... times better than vanilla
 
-This mod is designed for a few simple things:
-1. centralized code for all CHTechIndustries mods
-2. simple patche's for rimworld (credit to Zyro for them)
-3. ensure specific load orders, such as makeing sure a core always loads above my mods, without manual specification
+Now, you may be asking how. And, well, I'll tell you. It increases the maximum number of memes you can have to a max of 100! And venerated animals
 
-Next, possibly the most important part, Credits:
-1. Zyro, for Un-Un-Limmited, which is integrated into this mod. if you only want that patch, go check out his mod!
+So, a simpler overview: 
+With this mod you can have way more memes with ideology (0-100 memes).
+You can change the minimum memes and the maximum memes in the mod settings options. (broken)
+You can also change how many memes NPC factions have (1-3 memes).
+You can also change the maximum amount of venerated animals (18 venerated animals).
 
-
-Note: While not a requirment, the mod Need Bar Overflow by AmCh is highly recommended, especially if you use any of my other mods
-	</description>
+note: this mod purpusfully doesn't "support" 1.7. In 1.7 there seems to be an intermitent issue. This mod will work on 1.7, but can often malfunction. a 1.7+ will come "soon"
+</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
 			<displayName>Harmony</displayName>
-			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
-			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/</downloadUrl>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
 		</li>
-	<!--	<li>
-			<packageId>zetrith.prepatcher</packageId>
-			<displayName>Prepatcher</displayName>
-			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2934420800</steamWorkshopUrl>
-			<downloadUrl>https://github.com/Zetrith/Prepatcher</downloadUrl>
-		</li> -->
-
 		<li>
-			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
-			<displayName>Vanilla Expanded Framework</displayName>
-			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013</steamWorkshopUrl>
-			<downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework</downloadUrl>
-		</li>
-		<!-- <li>
-			<packageId>imranfish.xmlextensions</packageId>
-			<displayName>XML Extensions</displayName>
-			<downloadUrl>https://github.com/15adhami/XmlExtensions/releases</downloadUrl>
-			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206</steamWorkshopUrl>
-		</li> -->
-		<li>
-			<packageId>neronix17.toolbox</packageId>
-			<displayName>Tabula Rasa</displayName>
-			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=1660622094</steamWorkshopUrl>
+			<packageId>Ludeon.Rimworld.Ideology</packageId>
+			<displayName>Ideology</displayName>
 		</li>
 	</modDependencies>
 	<loadAfter>
-		<!-- all DLC's -->		
-			<li>ludeon.rimworld</li>
-			<li>ludeon.rimworld.royalty</li>
-			<li>ludeon.rimworld.ideology</li>
-			<li>ludeon.rimworld.biotech</li>
-			<li>ludeon.rimworld.anomaly</li>
-			<li>ludeon.rimworld.odyssey</li>
-		
-		
-		<!-- frameworks/ mods that should be above this (soft compatibility/ ordering for compat/ in use by other mods so sorting) -->
-		<li>ebsg.framework</li>
-		<li>neronix17.tweaksgalore</li>
-		<li>redmattis.betterprerequisites</li>
-		<li>pathfinding.framework</li>
-		<li>smashphil.vehicleframework</li>
-		<li>zetrith.prepatcher</li>
-		<li>ferny.worldbuilder</li>
-		
-		<!-- Jecstools variants -->
-		<li>jecrell.jecstools</li> <!-- main jecs tools -->
-		<li>zal.jecsliterwom</li> <!-- a simplified one for use with RoM -->
-
-
-		<!-- ultilitys that I suspect are supossed to go above, here to easily have said feature added (enforcing said order)
-			<li>blockdude.scrollablegizmos</li>
-		 -->
-		
-		<!-- frameworks in use with other of my mods, unknown if they should be above my core, or just above the specified mod
-			<li>superherogenesbase.mod</li>
-			<li>sarg.alphagenes</li>
-			
-		-->
-		
-		<!-- frameworks with semi-soon plans, put here so it's prepared
-			
-		-->
-		
-		<!-- frameworks that useage is more long-term, so commented out 
-			<li>kaitorisenkou.bodywarper.framework</li>
-			<li>thesepeople.ritualattachableoutcomes</li>
-			<li>neronix17.asimov</li>
-			<li>q308744928.cadframework</li>
-		-->
-		
-		<!-- vehicle framework mods -->
-		<li>oels.vehiclemapframework</li> <!-- framework for vehicles to have structures on them -->
-		<li>chaotic.rvinterior</li> <!-- framework for vehicles to have structures in them -->	
-		
-		<!-- misc mods -->
-		<li>chtech.devorder</li> 
-			<!-- this will contain some auto-ordering that will just help organize my modlist so I can see what I have when developing my mods -->
-		<li>void.charactereditor</li>
-		<li>edb.preparecarefully</li>
-
-		
-<!-- frameworks that need to be loaded above just due to their annoying habbit of causing incompatibilities if bellow mods. -->
-		<li>jecrell.jecstools</li>
-		<li>erdelf.humanoidalienraces</li>
-<!-- might want to load before, not sure if should be defined, or be circumnstance-based
-		<li>unlimitedhugs.hugslib</li>
--->
-
-	<!-- mods to aid in developing / publishing -->
-			<!-- visulize -->
-				<li>mlie.visualxmlpatches</li>
-				<li>brrainz.visualexceptions</li>
-	 
+		<li>chtech.core</li> <!-- contains some miscelaneus patches, makes tweaksgalore default to better setup -->
+		<li>neronix17.toolbox</li> <!-- adds changelog capability -->
+		<li>sarg.alphamemes</li>
+		<li>vanillaexpanded.vmemese</li>
 	</loadAfter>
-
-	<loadBefore>
-		<!-- core as soft dependency -->
-		<li>chtech.opThings.Pack</li>
-		
-		<!-- proper ordering (meaning these mods are supposed to be here for whatever reason. Basicly, enforceing that mods order) -->
-		<li>co.uk.epicguru.whatsthatmod</li>
-		
-		<!-- mods to aid publishing / developing -->
-		<li>smashphil.xmlpatchhelper</li>
-		<li>gege.customxenotypeexportertoolreupload</li>
-		<li>nightmare.jaxe.publisherplusmultiversionfork</li>
-			<li>gege.exportedxenotypestoragemodfolder</li>
-	</loadBefore>
-	<incompatibleWith>
-		<li>zyro.ununlimited</li> <!-- code is used here too -->
-		
-		<!-- redundent and can cause errors -->
-			<!-- similar code is included in this mod, so it could cause errors (unlikley), and is redundent (guarenteed) -->
-			<li>paragon.hanul.unlimitedarmor</li>
-			<li>grimm.unlimited</li>
-			
-			<packageId>CHTech.core</packageId> <!--the original mod -->
-			
-	</incompatibleWith>
 </ModMetaData>
